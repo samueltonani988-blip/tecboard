@@ -22,8 +22,8 @@
 
 /*Estilo Desktop*/
 body{
-    background-color: #FFFFFF;
-    color: #000000
+    background-color: #000000;
+    color: #FFFFFF
 }
 header img{
     display: block;
@@ -34,7 +34,7 @@ h1 span{
     color: #9747FF
 }
 h1{ 
-    font-size: 64px;      
+    font-size: 80px;      
     font-family: "Unbounded", sans-serif;
     text-align: center;
     margin-top: 60px;   
